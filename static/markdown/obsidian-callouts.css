@@ -24,6 +24,25 @@
   }
 }
 
+h1 {
+  color: #E95553;
+}
+h2 {
+  color: #63B5D9;
+}
+h3 {
+  color: #8DE4AC;
+}
+h4 {
+  color: #FFA500;
+}
+h5 {
+  color: #BBBBBB;
+}
+h6 {
+  color: #B3B3B3;
+}
+
 .obsidian-callout {
   padding: 0.5rem 1rem;
   margin-bottom: 16px;
